@@ -1,0 +1,4 @@
+# JSONL은 append-only 이므로 union 병합을 쓴다.
+# 로컬 수집과 클라우드 수집이 겹쳐도 양쪽 줄이 모두 살아남는다.
+# 중복 줄은 rebuild 시 url_key UNIQUE 로 자동 제거된다.
+data/**/*.jsonl merge=union
